@@ -1,0 +1,141 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ff9a9e, #fecfef);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #fff0f6;
+    padding: 30px;
+    width: 360px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(255, 105, 180, 0.3);
+    text-align: center;
+}
+
+h1 {
+    color: #d63384;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    border-radius: 12px;
+    border: 2px solid #ff85c1;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+input:focus {
+    border-color: #d63384;
+}
+
+.buttons button {
+    padding: 8px 12px;
+    margin: 5px;
+    border: none;
+    border-radius: 12px;
+    background-color: #ff85c1;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buttons button:hover {
+    background-color: #d63384;
+    transform: scale(1.05);
+}
+
+#items {
+    margin-top: 20px;
+}
+
+/* هنا الحيلة ✨ */
+.task {
+    background: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.2);
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.task {
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.done {
+    cursor: pointer;
+    font-size: 18px;
+    color: #ff69b4;
+    transition: 0.3s;
+}
+
+.done:hover {
+    transform: scale(1.2);
+}
+
+.completed .text {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.7;
+}
+.task {
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.icons {
+    display: flex;
+    gap: 10px;
+}
+
+.done {
+    cursor: pointer;
+    font-size: 18px;
+    color: #ff69b4;
+    transition: 0.3s;
+}
+
+.done:hover {
+    transform: scale(1.2);
+}
+
+.delete {
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.delete:hover {
+    transform: scale(1.2);
+}
+
+.completed .text {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.7;
+}
